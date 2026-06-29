@@ -1,0 +1,16 @@
+Task 1: Data Cleaning and Preprocessing
+
+Dataset:
+Netflix Movies and TV Shows (Kaggle)
+
+Changes Made:
+- Checked for missing values.
+- Removed duplicate rows.
+- Filled missing values in Director, Cast, Country, and Rating columns.
+- Renamed column headers to lowercase with underscores.
+- Converted Date Added to dd-mm-yyyy format.
+- Standardized text values in the Type column.
+- Exported the cleaned dataset as netflix_titles_cleaned.csv.
+
+Outcome:
+The dataset is now clean, consistent, and ready for analysis or visualization.
